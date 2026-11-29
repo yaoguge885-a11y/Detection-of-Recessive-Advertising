@@ -1,6 +1,6 @@
 # DoRA 文献资料
 
-[隐性广告与多模态方法（20）](#隐性广告与多模态方法) · [社交媒体虚假信息（4）](#社交媒体虚假信息) · [智能体与大模型（5）](#智能体与大模型)
+[隐性广告与多模态方法（21）](#隐性广告与多模态方法) · [社交媒体虚假信息（4）](#社交媒体虚假信息) · [智能体与大模型（5）](#智能体与大模型)
 
 ## 隐性广告与多模态方法
 
@@ -19,6 +19,7 @@
 | [Hidden in Plain Sight: Reasoning in Underspecified and Misspecified Scenarios for Multimodal LLMs](<文献/隐性广告识别相关文献/Hidden in Plain Sight.pdf>) | 多模态推理、指代歧义、图文矛盾、澄清提问 |
 | [SURE: Safety Understanding and Reasoning Enhancement for Multimodal Large Language Models](<文献/隐性广告识别相关文献/SURE - Safety Understanding and Reasoning Enhancement.pdf>) | 多模态安全、风险识别、安全推理、过度拒答 |
 | [CHASM: Unveiling Covert Advertisements on Chinese Social Media](<文献/隐性广告识别相关文献/CHASM_Unveiling_Covert_Advertisements_on_Chinese_Social_Media.pdf>) | 隐蔽广告数据集、中文社媒、多模态大模型评测、标注体系 |
+| [Revealing Subtle Marketing: A Benchmark and Framework for Social Media Covert Advertisements Detection](<文献/隐性广告识别相关文献/Revealing_Subtle_Marketing.pdf>) | SCAN、小红书和 Instagram、单通道与联合视角、门控融合、协同训练 |
 | [Turning Trust to Transactions: Tracking Affiliate Marketing and FTC Compliance in YouTube's Influencer Economy](<文献/隐性广告识别相关文献/Turning_Trust_to_Transactions_Tracking_Affiliate_Marketing_and_FTC_Compliance_in_YouTube_Influencer_Economy.pdf>) | 联盟营销、FTC 披露合规、YouTube 测量、创作者经济 |
 | [InstaSynth: Opportunities and Challenges in Generating Synthetic Instagram Data with chatGPT for Sponsored Content Detection](<文献/隐性广告识别相关文献/InstaSynth_Opportunities_and_Challenges_in_Generating_Synthetic_Instagram_Data_with_ChatGPT_for_Sponsored_Content_Detection.pdf>) | 合成数据生成、ChatGPT、赞助内容检测、数据保真度 |
 | [TAIGR: Towards Modeling Influencer Content on Social Media via Structured, Pragmatic Inference](<文献/隐性广告识别相关文献/TAIGR_Towards_Modeling_Influencer_Content_on_Social_Media_via_Structured_Pragmatic_Inference.pdf>) | 结构化语用推理、论证图、影响者内容、概率校验 |
